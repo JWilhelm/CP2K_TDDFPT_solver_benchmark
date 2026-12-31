@@ -1,0 +1,93 @@
+test                                                   reference       new   change   memory  verdict
+COHSEX_hBN_aug-DZVP_Gamma                                 94.9 s    94.8 s   -0.1 %    25 GB  ok
+GW_Al_metal_aug-DZVP_k12                                  41.3 s    41.4 s   +0.1 %    33 GB  ok
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED                   40.9 s    40.9 s   -0.1 %    28 GB  ok
+GW_Al_metal_aug-DZVP_k13                                  43.3 s    43.3 s   +0.1 %    40 GB  ok
+GW_Al_metal_aug-DZVP_k24                                 168.4 s   168.7 s   +0.2 %   122 GB  ok
+GW_GaAs_aug-DZVP_k6                                      118.2 s   118.4 s   +0.2 %    35 GB  FAIL: memory 32 -> 35 GB
+GW_MgO_all-electron_def2-TZVP_k4                         223.6 s   225.0 s   +0.7 %    17 GB  ok
+GW_MoS2_3x3_aug-SZV_Gamma                                 85.2 s    85.1 s   -0.1 %    18 GB  ok
+GW_MoS2_4x4_aug-SZV_Gamma                                121.1 s   121.0 s   -0.1 %    21 GB  ok
+GW_MoS2_aug-SZV_k16                                       48.3 s    48.5 s   +0.4 %    39 GB  ok
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED                        49.2 s    49.0 s   -0.5 %    40 GB  ok
+GW_MoS2_aug-SZV_k9                                        26.3 s    25.8 s   -2.0 %    18 GB  ok
+GW_NiO_UKS_DZVP_k4                                       120.2 s   121.0 s   +0.7 %    14 GB  ok
+GW_Si_aug-DZVP_k12                                       138.5 s   138.1 s   -0.3 %   109 GB  ok
+GW_Si_aug-DZVP_k7                                         58.9 s    59.2 s   +0.5 %    27 GB  ok
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED                          69.7 s    69.3 s   -0.5 %    38 GB  ok
+GW_Si_aug-TZVP_k8                                        568.8 s   569.4 s   +0.1 %   105 GB  ok
+GW_WSe2_aug-TZVP_k12                                     416.3 s   417.2 s   +0.2 %    81 GB  ok
+GW_ZnO_all-electron_def2-TZVP_k4                         189.7 s   189.3 s   -0.2 %    16 GB  ok
+GW_ZrO2_aug-SZV_k2                                       941.4 s   940.1 s   -0.1 %    47 GB  ok
+GW_pentacene_all-electron_aug-cc-pVTZ                    340.2 s   339.4 s   -0.2 %    41 GB  ok
+GW_polyacetylene_8x_aug-DZVP_Gamma                        40.0 s    40.4 s   +1.0 %    20 GB  ok
+HSE06_ADMM_MD_NaCl_DZVP_k4                                73.4 s    72.7 s   -0.9 %     8 GB  ok
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10                  39.4 s    39.4 s   -0.0 %    37 GB  ok
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12      351.3 s   350.5 s   -0.2 %   104 GB  ok
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11               100.0 s    99.7 s   -0.2 %    56 GB  ok
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9                     86.8 s    86.7 s   -0.1 %    44 GB  ok
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7                        92.0 s    92.1 s   +0.1 %    81 GB  ok
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED                    46.4 s    46.2 s   -0.5 %    53 GB  ok
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8                        46.5 s    46.3 s   -0.3 %    53 GB  ok
+HSE06_ADMM_ZnO_DZVP_k9                                    38.4 s    38.7 s   +0.7 %    39 GB  ok
+HSE06_ADMM_bands_GaAs_TZVP_k8                             21.7 s    21.7 s   +0.3 %    11 GB  ok
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12                      11.3 s    11.2 s   -0.6 %     8 GB  ok
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18                     14.8 s    14.7 s   -0.6 %    12 GB  ok
+HSE06_Al_metal_aug-TZVP_k12                              897.5 s   902.0 s   +0.5 %    71 GB  ok
+HSE06_Fe_UKS_TZVP_k8                                     635.9 s   634.9 s   -0.1 %    43 GB  ok
+HSE06_Kr_aug-TZVP_k6                                     626.2 s   626.4 s   +0.0 %    64 GB  ok
+HSE06_MoS2_aug-DZVP_k9_numeric                            92.7 s    92.5 s   -0.3 %    24 GB  ok
+HSE06_NaCl_aug-DZVP_k8                                   215.4 s   215.1 s   -0.1 %    27 GB  ok
+HSE06_NaCl_aug-DZVP_k8_2_threads                         237.7 s   237.9 s   +0.1 %    63 GB  warning: mp_sum_dm 11.6 -> 15.1 s
+HSE06_NaCl_sheared_DZVP_k4                                11.9 s    11.8 s   -0.7 %     7 GB  ok
+HSE06_Si216_aug-DZVP_Gamma                               140.5 s   140.8 s   +0.2 %    88 GB  ok
+HSE06_Si8_aug-DZVP_k3                                    439.2 s   437.5 s   -0.4 %    38 GB  ok
+HSE06_Si_aug-DZVP_k16                                    140.3 s   141.1 s   +0.6 %    44 GB  ok
+HSE06_Si_aug-DZVP_k4_cell_opt                            716.9 s   719.9 s   +0.4 %    32 GB  ok
+HSE06_Si_aug-DZVP_k4_numeric                             313.7 s   313.4 s   -0.1 %    19 GB  ok
+HSE06_Si_aug-DZVP_k8                                     470.3 s   469.7 s   -0.1 %    46 GB  ok
+HSE06_Si_sheared_aug-DZVP_k5                             255.6 s   256.1 s   +0.2 %    24 GB  ok
+HSE06_bands_Si_aug-DZVP_k6                                71.5 s    71.6 s   +0.1 %    31 GB  ok
+HSE06_forces_MoS2_layer_aug-DZVP_k6                      262.4 s   263.1 s   +0.3 %    21 GB  ok
+HSE06_forces_Si_aug-DZVP_k5_auto                         113.9 s   114.2 s   +0.2 %    22 GB  ok
+HSE06_forces_hBN_layer_aug-DZVP_k12                       78.1 s    78.1 s   +0.0 %    10 GB  ok
+PBE0_ADMM_C_DZVP_k16_by_Growl_1                           50.3 s    50.1 s   -0.4 %    32 GB  ok
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6                        47.5 s    47.5 s   -0.1 %    61 GB  ok
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3                    44.8 s    44.5 s   -0.5 %    40 GB  ok
+PBE0_ADMM_MgO_aug-TZVP_k11                                42.9 s    42.9 s   -0.1 %    24 GB  ok
+PBE0_ADMM_MgO_aug-TZVP_k12                                47.9 s    47.9 s   -0.0 %    32 GB  ok
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED                 48.0 s    47.9 s   -0.2 %    28 GB  ok
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4                         35.3 s    34.9 s   -1.0 %    58 GB  ok
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2                          27.9 s    27.9 s   +0.0 %    28 GB  ok
+PBE0_ADMM_Si_TZVP_k20                                     65.7 s    65.6 s   -0.1 %    37 GB  ok
+PBE0_ADMM_forces_hBN_layer_TZVP_k30                        7.2 s     7.5 s   +4.6 %     8 GB  ok
+PBE0_Al_metal_aug-DZVP_k12_full_SCF                      155.2 s   157.1 s   +1.2 %    25 GB  ok
+PBE0_H2O64_TZV2P_Gamma                                  1146.0 s  1154.0 s   +0.7 %    38 GB  ok
+PBE0_Si_aug-DZVP_k8_energy                                74.2 s    74.2 s   +0.0 %    31 GB  ok
+RPA_Al_metal_ccGRB-Q_k8                                  288.4 s   288.4 s   -0.0 %    40 GB  ok
+RPA_H2O16_cluster_all-electron_def2-TZVP                  81.0 s    80.6 s   -0.4 %    35 GB  ok
+RPA_H2O64_DZVP_Gamma                                     180.9 s   181.7 s   +0.4 %    21 GB  ok
+RPA_Si_ccGRB-Q_k7                                        143.4 s   143.4 s   +0.0 %    42 GB  ok
+RPA_Si_ccGRB-Q_k8                                        151.5 s   152.1 s   +0.4 %    59 GB  ok
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED                         151.0 s   150.9 s   -0.0 %    58 GB  ok
+RPA_forces_Al_metal_ccGRB-T_k10                          274.5 s   273.4 s   -0.4 %    39 GB  ok
+RPA_forces_LiH_all-electron_def2-TZVP_k4                 259.7 s   258.9 s   -0.3 %    33 GB  ok
+RPA_forces_Li_UKS_metal_QZ-RPA_k8                       FAIL: missing or not finished in the reference run and the new run
+RPA_forces_Mg_metal_QZ-RPA_k4                           FAIL: missing or not finished in the reference run and the new run
+RPA_forces_Si_ccGRB-D_k4_numeric                          64.3 s    64.7 s   +0.7 %    15 GB  ok
+RPA_forces_Si_ccGRB-T_k5                                 298.2 s   297.9 s   -0.1 %    40 GB  ok
+RPA_forces_Si_ccGRB-T_k6                                 302.6 s   303.0 s   +0.1 %    42 GB  ok
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED                  303.3 s   303.7 s   +0.1 %    41 GB  ok
+RPA_forces_hBN_ccGRB-Q_k12                               282.4 s   281.3 s   -0.4 %    62 GB  ok
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED                272.8 s   274.3 s   +0.6 %    61 GB  ok
+RPA_forces_hBN_ccGRB-Q_k9                                253.3 s   253.9 s   +0.2 %    49 GB  warning: mp_sum_dm 22.5 -> 25.4 s
+RPA_forces_polyacetylene_ccGRB-Q_k16                      74.4 s    74.7 s   +0.3 %    32 GB  ok
+RTBSE_benzene_TDA_aug-DZVP                                39.3 s    38.8 s   -1.2 %    11 GB  ok
+RTBSE_benzene_aug-DZVP                                    55.7 s    56.1 s   +0.8 %    11 GB  ok
+TDDFT_HSE06_ADMM_H2O64_TZVP_Gamma                        110.4 s   106.7 s   -3.4 %    20 GB  ok
+TDDFT_PBE0_rubrene_TZVP                                  115.0 s   112.0 s   -2.6 %    19 GB  ok
+TDDFT_PBE0_rubrene_cation_UKS_TZVP                       245.8 s   241.4 s   -1.8 %    26 GB  ok
+evGW0_Si_aug-DZVP_k9                                      90.1 s    89.6 s   -0.5 %    39 GB  ok
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5                       19.2 s    19.3 s   +0.4 %    48 GB  ok
+sum                                                    16435.9 s 16440.3 s   +0.0 %
+3 of 90 tests failed: GW_GaAs_aug-DZVP_k6, RPA_forces_Li_UKS_metal_QZ-RPA_k8, RPA_forces_Mg_metal_QZ-RPA_k4
